@@ -20,7 +20,7 @@ static const Color _indigo= Colors.indigo;
 
      return ThemeData(
    
-
+//tema de la appbar
  appBarTheme: AppBarTheme(
       backgroundColor: colorSheme.primary,
       foregroundColor: colorSheme.onPrimary,
@@ -28,19 +28,23 @@ static const Color _indigo= Colors.indigo;
       elevation: 12,
       shadowColor: Colors.black54,
 
+//tema de iconos
       iconTheme: IconThemeData(
         color: Colors.white,
         size: 28
     ),
+
     actionsIconTheme: IconThemeData(
       color: Colors.white,
       size: 26
     ),
+
     shape: RoundedRectangleBorder(
       borderRadius: BorderRadiusGeometry.vertical(
         bottom: Radius.circular(12)
       )
     ),
+
     titleTextStyle: TextStyle(
       letterSpacing: 10,
       fontSize: 25,
@@ -49,6 +53,7 @@ static const Color _indigo= Colors.indigo;
     )
     ),
     
+//tema de los botones flotantes
     floatingActionButtonTheme: FloatingActionButtonThemeData(
       backgroundColor: Color(0xFFf59e0b),
       foregroundColor: Color(0xFF1e293b),
@@ -63,6 +68,7 @@ static const Color _indigo= Colors.indigo;
       )
           ),
 
+//temas de los los  botones
           elevatedButtonTheme: ElevatedButtonThemeData(
             style: OutlinedButton.styleFrom(
               foregroundColor: colorSheme.primary,
@@ -89,6 +95,8 @@ static const Color _indigo= Colors.indigo;
             )
           ),
 
+
+//tema de los textos
           textTheme: TextTheme(
             headlineMedium: TextStyle(fontSize: 24, fontWeight: FontWeight.bold, letterSpacing: -0.5),
             titleLarge: TextStyle(fontSize: 20, fontWeight: FontWeight.w600,),
@@ -113,6 +121,9 @@ static const Color _indigo= Colors.indigo;
           ),
           ),
 
+
+
+//tema de los textfield
           inputDecorationTheme: InputDecorationTheme(
             filled: true,
             fillColor: Colors.deepPurple.shade100,
@@ -121,13 +132,14 @@ static const Color _indigo= Colors.indigo;
               borderRadius: BorderRadius.circular(15),
               borderSide: BorderSide(color: colorSheme.secondary, width: 5),
             ),
-            labelStyle: TextStyle(color: colorSheme.secondary),
+            labelStyle: TextStyle(color: Colors.black),
             prefixIconColor: Colors.white,
             prefixIconConstraints: BoxConstraints(
               minWidth: 48,
               maxHeight: 48
             ),
           ),
+
 
           switchTheme: SwitchThemeData(
             thumbColor: WidgetStateProperty.resolveWith((states){
@@ -137,6 +149,9 @@ static const Color _indigo= Colors.indigo;
           trackColor: WidgetStateProperty.resolveWith((states){
               return states.contains(WidgetState.selected) ? Colors.green : Colors.red;
             }),),
+
+
+
             checkboxTheme: CheckboxThemeData(
               fillColor: WidgetStateProperty.resolveWith((states){
               return states.contains(WidgetState.selected) ? Colors.green : Colors.red;             
@@ -144,17 +159,25 @@ static const Color _indigo= Colors.indigo;
           shape: RoundedRectangleBorder(borderRadius: BorderRadiusGeometry.circular(4))
             ),
 
+
+//tema del slider
             sliderTheme: SliderThemeData(
-              activeTrackColor: colorSheme.primary,
-              inactiveTrackColor: Colors.green,
-              thumbColor: Colors.amber
+              activeTrackColor: Colors.green,
+              inactiveTrackColor: Colors.red,
+              thumbColor: colorSheme.primary
             ),
+
+
+
             chipTheme: ChipThemeData(
               backgroundColor: colorSheme.primary,
               labelStyle: TextStyle(color: Colors.white, fontWeight: FontWeight.bold),
               shape: RoundedRectangleBorder(borderRadius: BorderRadiusGeometry.circular(8)),
               side: BorderSide.none
             ),
+
+
+
             dividerTheme: DividerThemeData(
               color: colorSheme.primary,
               thickness: 2.5,
